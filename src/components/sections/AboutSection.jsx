@@ -24,10 +24,10 @@ export default function AboutSection({ content }) {
         {/* Section Header */}
         <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          
+          
+          
+          
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">{content.title}</h2>
           <p className="text-lg text-muted-foreground mb-2">{content.subtitle}</p>
@@ -36,10 +36,10 @@ export default function AboutSection({ content }) {
         {/* Description */}
         <motion.div
           className="max-w-4xl mx-auto mb-12"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          
+          
+          
+          
         >
           <p className="text-lg text-muted-foreground text-center leading-relaxed">
             {content.description}
@@ -49,10 +49,10 @@ export default function AboutSection({ content }) {
         {/* Mission & Vision */}
         <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-16">
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            
+            
+            
+            
           >
             <Card className="h-full">
               <CardContent className="p-8">
@@ -68,10 +68,10 @@ export default function AboutSection({ content }) {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
+            
+            
+            
+            
           >
             <Card className="h-full">
               <CardContent className="p-8">
@@ -89,10 +89,10 @@ export default function AboutSection({ content }) {
 
         {/* Core Values */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.4 }}
+          
+          
+          
+          
         >
           <h3 className="text-2xl font-bold text-center mb-8">Our Core Values</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -101,10 +101,10 @@ export default function AboutSection({ content }) {
               return (
                 <motion.div
                   key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: 0.1 * index }}
+                  
+                  
+                  
+                  
                 >
                   <Card className="h-full hover:shadow-lg transition-shadow">
                     <CardContent className="p-6 text-center">

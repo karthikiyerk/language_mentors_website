@@ -20,10 +20,10 @@ export default function CoursesSection({ courses }) {
         {/* Section Header */}
         <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          
+          
+          
+          
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Our Courses</h2>
           <p className="text-lg text-muted-foreground">
@@ -43,10 +43,10 @@ export default function CoursesSection({ courses }) {
             return (
               <motion.div
                 key={course.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                
+                
+                
+                
               >
                 <Card className="h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                   <CardHeader>

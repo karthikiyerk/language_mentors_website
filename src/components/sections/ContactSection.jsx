@@ -59,10 +59,10 @@ export default function ContactSection({ contact }) {
         {/* Section Header */}
         <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          
+          
+          
+          
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
           <p className="text-lg text-muted-foreground">
@@ -73,10 +73,10 @@ export default function ContactSection({ contact }) {
         <div className="grid lg:grid-cols-2 gap-12 max-w-7xl mx-auto mb-20">
           {/* Contact Form */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
+            
+            
+            
+            
           >
             <Card>
               <CardContent className="p-8">
@@ -158,10 +158,10 @@ export default function ContactSection({ contact }) {
 
           {/* Contact Information */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
+            
+            
+            
+            
             className="space-y-6"
           >
             <Card>
@@ -235,10 +235,10 @@ export default function ContactSection({ contact }) {
 
         {/* Google Reviews Section */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          
+          
+          
+          
         >
           <div className="text-center mb-12">
             <h3 className="text-3xl font-bold mb-4">What Our Students Say</h3>

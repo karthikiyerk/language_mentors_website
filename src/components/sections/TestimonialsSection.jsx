@@ -37,10 +37,10 @@ export default function TestimonialsSection({ testimonials }) {
         {/* Section Header */}
         <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          
+          
+          
+          
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Student Success Stories</h2>
           <p className="text-lg text-muted-foreground">
@@ -54,9 +54,9 @@ export default function TestimonialsSection({ testimonials }) {
             {visibleTestimonials.map((testimonial, index) => (
               <motion.div
                 key={`${currentIndex}-${index}`}
-                initial={{ opacity: 0, x: 50 }}
+                
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                
                 className={index > 0 ? 'hidden md:block' : ''}
               >
                 <Card className="h-full hover:shadow-xl transition-shadow">
