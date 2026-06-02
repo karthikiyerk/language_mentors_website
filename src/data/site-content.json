@@ -1,0 +1,420 @@
+{
+  "site": {
+    "name": "The Language Mentors",
+    "tagline": "Achieve Your Global Education & Career Goals",
+    "description": "Premium educational consulting and test preparation institute specializing in IELTS, PTE, TOEFL, German, and French language training."
+  },
+  "hero": {
+    "title": "Achieve Your Global Education & Career Goals",
+    "subtitle": "Expert coaching for IELTS, PTE, TOEFL, German & French with personalized guidance from industry-leading mentors",
+    "ctaPrimary": "Book Free Consultation",
+    "ctaSecondary": "Explore Courses",
+    "features": [
+      "15+ Years of Excellence",
+      "10,000+ Success Stories",
+      "Expert Native Trainers",
+      "Flexible Learning Options"
+    ]
+  },
+  "stats": [
+    {
+      "value": "10,000+",
+      "label": "Students Trained",
+      "icon": "users"
+    },
+    {
+      "value": "95%",
+      "label": "Success Rate",
+      "icon": "trophy"
+    },
+    {
+      "value": "15+",
+      "label": "Years Experience",
+      "icon": "calendar"
+    },
+    {
+      "value": "50+",
+      "label": "Expert Trainers",
+      "icon": "award"
+    }
+  ],
+  "about": {
+    "title": "About The Language Mentors",
+    "subtitle": "Your Trusted Partner in Global Education",
+    "description": "The Language Mentors is a premier educational consulting and test preparation institute dedicated to helping students and professionals achieve their international education and career aspirations. With over 15 years of excellence, we have successfully trained more than 10,000 students for IELTS, PTE, TOEFL, and foreign language certifications.",
+    "mission": "To empower individuals with world-class language skills and educational guidance, enabling them to succeed in global opportunities.",
+    "vision": "To be the most trusted and preferred educational consulting partner for students pursuing international education.",
+    "values": [
+      {
+        "title": "Excellence",
+        "description": "We maintain the highest standards in teaching and student support."
+      },
+      {
+        "title": "Integrity",
+        "description": "We provide honest guidance and transparent processes."
+      },
+      {
+        "title": "Innovation",
+        "description": "We continuously update our methods with the latest educational trends."
+      },
+      {
+        "title": "Student Success",
+        "description": "Your success is our ultimate goal and measure of achievement."
+      }
+    ]
+  },
+  "courses": [
+    {
+      "id": "ielts",
+      "title": "IELTS Preparation",
+      "description": "Comprehensive training for all IELTS modules - Listening, Reading, Writing, and Speaking. Get band 7+ with our expert guidance.",
+      "duration": "6-8 weeks",
+      "level": "All Levels",
+      "format": "Online & Offline",
+      "features": [
+        "Mock tests with detailed feedback",
+        "One-on-one speaking practice",
+        "Writing correction by experts",
+        "Flexible batch timings",
+        "Study materials included"
+      ],
+      "icon": "book-open"
+    },
+    {
+      "id": "pte",
+      "title": "PTE Academic",
+      "description": "Master PTE Academic with AI-based practice, expert strategies, and personalized coaching to achieve your target score.",
+      "duration": "4-6 weeks",
+      "level": "All Levels",
+      "format": "Online & Offline",
+      "features": [
+        "AI-powered practice platform",
+        "Speaking & writing templates",
+        "Regular mock tests",
+        "Score prediction system",
+        "24/7 doubt clearing"
+      ],
+      "icon": "laptop"
+    },
+    {
+      "id": "toefl",
+      "title": "TOEFL Training",
+      "description": "Complete TOEFL iBT preparation with proven strategies, practice materials, and expert mentorship for top scores.",
+      "duration": "6-8 weeks",
+      "level": "Intermediate to Advanced",
+      "format": "Online & Offline",
+      "features": [
+        "Comprehensive study materials",
+        "Full-length mock tests",
+        "Note-taking strategies",
+        "Time management techniques",
+        "Integrated task practice"
+      ],
+      "icon": "graduation-cap"
+    },
+    {
+      "id": "german",
+      "title": "German Language (A1-C2)",
+      "description": "Learn German from native speakers. Courses aligned with Goethe-Institut standards for all CEFR levels.",
+      "duration": "3-6 months per level",
+      "level": "A1 to C2",
+      "format": "Online & Offline",
+      "features": [
+        "Native German trainers",
+        "Goethe-Institut certified",
+        "Small batch sizes",
+        "Cultural immersion activities",
+        "Job & study guidance"
+      ],
+      "icon": "globe"
+    },
+    {
+      "id": "french",
+      "title": "French Language (A1-C2)",
+      "description": "Master French with native speakers. TEF/TCF exam preparation and courses for all proficiency levels.",
+      "duration": "3-6 months per level",
+      "level": "A1 to C2",
+      "format": "Online & Offline",
+      "features": [
+        "Native French trainers",
+        "TEF/TCF exam prep",
+        "Interactive sessions",
+        "Cultural workshops",
+        "Immigration guidance"
+      ],
+      "icon": "languages"
+    },
+    {
+      "id": "spoken-english",
+      "title": "Spoken English",
+      "description": "Improve your English communication skills with personalized coaching for professional and personal growth.",
+      "duration": "2-3 months",
+      "level": "Beginner to Advanced",
+      "format": "Online & Offline",
+      "features": [
+        "Accent training",
+        "Group discussions",
+        "Presentation skills",
+        "Confidence building",
+        "Interview preparation"
+      ],
+      "icon": "message-circle"
+    }
+  ],
+  "services": [
+    {
+      "title": "Educational Consulting",
+      "description": "Expert guidance for studying abroad - university selection, course selection, and application support.",
+      "icon": "briefcase",
+      "features": [
+        "University shortlisting",
+        "Course recommendations",
+        "Application assistance",
+        "SOP/LOR writing",
+        "Scholarship guidance"
+      ]
+    },
+    {
+      "title": "Visa Assistance",
+      "description": "Complete visa application support with documentation, interview preparation, and application tracking.",
+      "icon": "file-check",
+      "features": [
+        "Document preparation",
+        "Visa interview coaching",
+        "Application tracking",
+        "Mock interviews",
+        "Post-visa support"
+      ]
+    },
+    {
+      "title": "Career Counseling",
+      "description": "Personalized career guidance to help you make informed decisions about your educational path.",
+      "icon": "compass",
+      "features": [
+        "Aptitude assessment",
+        "Career path planning",
+        "Industry insights",
+        "Job market analysis",
+        "Skill development"
+      ]
+    },
+    {
+      "title": "Test Preparation",
+      "description": "Intensive coaching for all major international tests with proven methodologies and success rates.",
+      "icon": "target",
+      "features": [
+        "Customized study plans",
+        "Regular assessments",
+        "Expert faculty",
+        "Study materials",
+        "Performance tracking"
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Joseph Shinson Mathew",
+      "role": "CEO & Founder",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+      "bio": "15+ years of experience in international education consulting and language training.",
+      "expertise": ["IELTS", "Educational Consulting", "Leadership"],
+      "qualifications": "Master's in Education, Cambridge Certified"
+    },
+    {
+      "name": "Sarah Anderson",
+      "role": "Head IELTS Trainer",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+      "bio": "Former IELTS examiner with 10+ years of training experience. Specialized in achieving Band 8+.",
+      "expertise": ["IELTS", "Speaking", "Writing"],
+      "qualifications": "CELTA, DELTA, IDP Certified"
+    },
+    {
+      "name": "Dr. Michael Schmidt",
+      "role": "German Language Expert",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+      "bio": "Native German speaker with PhD in Linguistics. Goethe-Institut certified trainer.",
+      "expertise": ["German A1-C2", "TestDaF", "Goethe Exams"],
+      "qualifications": "PhD Linguistics, Goethe-Institut Certified"
+    },
+    {
+      "name": "Marie Dubois",
+      "role": "French Language Expert",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+      "bio": "Native French speaker specializing in TEF/TCF preparation and French for immigration.",
+      "expertise": ["French A1-C2", "TEF/TCF", "Immigration French"],
+      "qualifications": "Alliance Française Certified, DELF/DALF Examiner"
+    },
+    {
+      "name": "Priya Sharma",
+      "role": "PTE Academic Specialist",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+      "bio": "PTE expert with proven track record of helping students achieve 79+ scores.",
+      "expertise": ["PTE Academic", "Speaking", "AI Scoring"],
+      "qualifications": "Pearson Certified, Master's in Applied Linguistics"
+    },
+    {
+      "name": "David Thompson",
+      "role": "TOEFL Trainer",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+      "bio": "TOEFL specialist with extensive experience in university admissions counseling.",
+      "expertise": ["TOEFL iBT", "Academic Writing", "University Prep"],
+      "qualifications": "ETS Certified, Master's in TESOL"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rahul Verma",
+      "course": "IELTS",
+      "rating": 5,
+      "score": "Band 8.0",
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop",
+      "text": "The Language Mentors transformed my IELTS preparation. The trainers are exceptional, and the study materials are comprehensive. I achieved Band 8.0 and got admission to my dream university in Canada!",
+      "university": "University of Toronto",
+      "country": "Canada"
+    },
+    {
+      "name": "Ananya Patel",
+      "course": "German A1-B2",
+      "rating": 5,
+      "score": "B2 Certified",
+      "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&h=100&fit=crop",
+      "text": "Learning German here was an amazing experience. The native trainers made complex grammar easy to understand. Now I'm working in Germany thanks to their excellent training!",
+      "university": "TU Munich",
+      "country": "Germany"
+    },
+    {
+      "name": "Vikram Singh",
+      "course": "PTE Academic",
+      "rating": 5,
+      "score": "82/90",
+      "image": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=100&h=100&fit=crop",
+      "text": "Best PTE coaching institute! The AI-based practice platform and expert guidance helped me score 82. The mock tests were exactly like the real exam. Highly recommended!",
+      "university": "University of Melbourne",
+      "country": "Australia"
+    },
+    {
+      "name": "Priya Menon",
+      "course": "TOEFL",
+      "rating": 5,
+      "score": "115/120",
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop",
+      "text": "Outstanding TOEFL preparation! The integrated task strategies and time management techniques were game-changers. Scored 115 and got into my top choice university.",
+      "university": "MIT",
+      "country": "USA"
+    },
+    {
+      "name": "Amit Kumar",
+      "course": "French A1-B1",
+      "rating": 5,
+      "score": "TEF B1",
+      "image": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=100&h=100&fit=crop",
+      "text": "The French classes were interactive and fun. Marie's teaching style made learning enjoyable. Successfully cleared my TEF exam and immigrated to Canada!",
+      "university": "N/A",
+      "country": "Canada (Immigration)"
+    },
+    {
+      "name": "Sneha Reddy",
+      "course": "IELTS",
+      "rating": 5,
+      "score": "Band 7.5",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop",
+      "text": "Excellent coaching with personalized attention. The speaking practice sessions boosted my confidence tremendously. Achieved Band 7.5 on my first attempt!",
+      "university": "University of Sydney",
+      "country": "Australia"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the duration of the IELTS course?",
+      "answer": "Our IELTS course typically runs for 6-8 weeks with flexible batch timings. The duration can be customized based on your current English proficiency level and target band score. We offer both regular and crash courses."
+    },
+    {
+      "question": "Do you provide study materials?",
+      "answer": "Yes, we provide comprehensive study materials including books, practice tests, online resources, and exclusive access to our learning portal. All materials are included in the course fee and are regularly updated to match current exam patterns."
+    },
+    {
+      "question": "Are classes available online?",
+      "answer": "Yes, we offer both online and offline classes. Our online classes are conducted via interactive platforms with live sessions, recorded lectures, and virtual doubt-clearing sessions. You can choose the mode that suits you best."
+    },
+    {
+      "question": "What is your success rate?",
+      "answer": "We maintain a 95% success rate with most students achieving their target scores on their first attempt. Our proven methodologies, experienced trainers, and personalized attention contribute to this high success rate."
+    },
+    {
+      "question": "Do you help with visa applications?",
+      "answer": "Yes, we provide complete visa assistance including documentation support, visa interview preparation, and application tracking. Our experienced counselors guide you through the entire visa process from start to finish."
+    },
+    {
+      "question": "Can I get a free demo class?",
+      "answer": "Absolutely! We offer free demo classes and consultation sessions. This helps you understand our teaching methodology and meet our trainers before enrolling. Book your free demo through our website or WhatsApp."
+    },
+    {
+      "question": "What is the batch size for classes?",
+      "answer": "We maintain small batch sizes of 10-15 students to ensure personalized attention. For language courses like German and French, batches are even smaller (6-10 students) to facilitate better interaction and practice."
+    },
+    {
+      "question": "Do you offer weekend batches?",
+      "answer": "Yes, we offer flexible timings including weekend batches, weekday batches, and fast-track courses. We understand that many students and working professionals need flexible schedules, so we accommodate various timing preferences."
+    },
+    {
+      "question": "How soon can I start a course?",
+      "answer": "New batches start every week for IELTS, PTE, and TOEFL. For German and French courses, batches typically start every 2-3 weeks. You can also join ongoing batches with personalized catch-up sessions."
+    },
+    {
+      "question": "Do you provide education loan assistance?",
+      "answer": "Yes, we have tie-ups with leading banks and financial institutions to help students secure education loans. Our counselors can guide you through the loan application process and documentation requirements."
+    }
+  ],
+  "contact": {
+    "email": "info@thelanguagementors.com",
+    "phone": "+91 98765 43210",
+    "whatsapp": "+919876543210",
+    "address": "123 Education Hub, MG Road, Bangalore - 560001, Karnataka, India",
+    "hours": "Mon-Sat: 9:00 AM - 7:00 PM",
+    "socialMedia": {
+      "facebook": "https://facebook.com/thelanguagementors",
+      "instagram": "https://instagram.com/thelanguagementors",
+      "linkedin": "https://linkedin.com/company/thelanguagementors",
+      "youtube": "https://youtube.com/@thelanguagementors"
+    },
+    "locations": [
+      {
+        "city": "Bangalore",
+        "address": "123 Education Hub, MG Road, Bangalore - 560001",
+        "phone": "+91 98765 43210"
+      },
+      {
+        "city": "Mumbai",
+        "address": "456 Learning Center, Andheri West, Mumbai - 400053",
+        "phone": "+91 98765 43211"
+      },
+      {
+        "city": "Delhi",
+        "address": "789 Knowledge Plaza, Connaught Place, New Delhi - 110001",
+        "phone": "+91 98765 43212"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Your Gateway to Global Education",
+    "copyright": "© 2024 The Language Mentors. All rights reserved.",
+    "quickLinks": [
+      { "label": "About Us", "href": "#about" },
+      { "label": "Courses", "href": "#courses" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Faculty", "href": "#faculty" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "/privacy" },
+      { "label": "Terms of Service", "href": "/terms" },
+      { "label": "Refund Policy", "href": "/refund" }
+    ]
+  },
+  "metadata": {
+    "title": "The Language Mentors - IELTS, PTE, TOEFL, German & French Coaching",
+    "description": "Premium educational consulting and test preparation institute. Expert coaching for IELTS, PTE, TOEFL, German, and French language training with 95% success rate.",
+    "keywords": "IELTS coaching, PTE preparation, TOEFL training, German language, French language, study abroad, visa assistance, educational consulting, Bangalore",
+    "ogImage": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=630&fit=crop"
+  }
+}

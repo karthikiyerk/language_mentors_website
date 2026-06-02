@@ -1,53 +1,50 @@
 'use client'
 
-import { useEffect } from "react";
-import Image from "next/image";
-import { HOME } from "@/lib/constants/testIds";
+import Navbar from '@/src/components/Navbar'
+import Footer from '@/src/components/Footer'
+import WhatsAppButton from '@/src/components/WhatsAppButton'
+import HeroSection from '@/src/components/sections/HeroSection'
+import StatsSection from '@/src/components/sections/StatsSection'
+import AboutSection from '@/src/components/sections/AboutSection'
+import CoursesSection from '@/src/components/sections/CoursesSection'
+import ServicesSection from '@/src/components/sections/ServicesSection'
+import FacultySection from '@/src/components/sections/FacultySection'
+import TestimonialsSection from '@/src/components/sections/TestimonialsSection'
+import FAQSection from '@/src/components/sections/FAQSection'
+import ContactSection from '@/src/components/sections/ContactSection'
+import { getContent } from '@/src/lib/content'
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await fetch('/api/');
-      const data = await response.json();
-      console.log(data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
+/**
+ * Home Page Component
+ * Main landing page with all sections
+ */
+export default function HomePage() {
+  // Load all content from JSON
+  const content = getContent()
 
   return (
-    <div>
-      <header className="App-header">
-        <a
-          data-testid={HOME.emergentLink}
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4"
-            alt="Emergent"
-            width={120}
-            height={120}
-          />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+    <div className="min-h-screen">
+      {/* Navigation */}
+      <Navbar content={content} />
 
-function App() {
-  return (
-    <div className="App">
-      <Home />
+      {/* Main Content */}
+      <main>
+        <HeroSection content={content.hero} />
+        <StatsSection stats={content.stats} />
+        <AboutSection content={content.about} />
+        <CoursesSection courses={content.courses} />
+        <ServicesSection services={content.services} />
+        <FacultySection faculty={content.faculty} />
+        <TestimonialsSection testimonials={content.testimonials} />
+        <FAQSection faq={content.faq} />
+        <ContactSection contact={content.contact} />
+      </main>
+
+      {/* Footer */}
+      <Footer content={content} />
+
+      {/* WhatsApp Float Button */}
+      <WhatsAppButton phone={content.contact.whatsapp} />
     </div>
-  );
+  )
 }
-
-export default App;
