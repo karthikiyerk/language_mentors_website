@@ -1,6 +1,7 @@
 import './globals.css'
 import { Providers } from './providers'
 import { getMetadata } from '@/src/lib/content'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 
 const metadata = getMetadata()
 
@@ -67,6 +68,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="antialiased">
         <Providers>{children}</Providers>
+        <SpeedInsights />
       </body>
     </html>
   )
